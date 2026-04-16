@@ -1,0 +1,101 @@
+/* Global */
+body {
+  background: #e5e7eb; /* light grey */
+  font-family: 'Segoe UI', sans-serif;
+  color: #1f2937;
+}
+
+/* Navbar */
+.navbar {
+  background: #1f2937 !important; /* dark grey */
+}
+
+.navbar input,
+.navbar select {
+  background: #374151;
+  border: none;
+  color: #fff;
+}
+
+.navbar input::placeholder {
+  color: #9ca3af;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  background: #f9fafb;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Product Image */
+.card img {
+  height: 180px;
+  object-fit: contain;
+  padding: 10px;
+  background: #f3f4f6;
+}
+
+/* Card Text */
+.card h6 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #374151;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #111827;
+}
+
+.btn-success {
+  background: #6b7280;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #4b5563;
+}
+
+
+.modal-content {
+  border-radius: 12px;
+  background: #f9fafb;
+}
+
+
+#loader {
+  font-size: 18px;
+  color: #374151;
+}
+
+
+#error {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+
+@media (max-width: 768px) {
+  .navbar .form-control,
+  .navbar .form-select {
+    margin-bottom: 10px;
+  }
+}
